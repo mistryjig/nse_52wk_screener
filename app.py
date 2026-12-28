@@ -95,7 +95,7 @@ require_passcode()
 # no heavy compute at request time). Filtering happens instantly in-memory.
 # ----------------------------------------------------------------------------
 # GitHub coordinates for the manual data-refresh fallback.
-GH_OWNER = "ej9909-create"
+GH_OWNER = "mistryjig"
 GH_REPO = "nse_52wk_screener"
 GH_WORKFLOW = "update-daily.yml"
 SNAPSHOT_RAW_URL = (f"https://raw.githubusercontent.com/{GH_OWNER}/{GH_REPO}/"
