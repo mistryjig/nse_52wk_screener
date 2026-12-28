@@ -22,7 +22,7 @@ jobs:
     steps:
       - name: Ping the app
         run: |
-          URL="https://nse-52wk-screener.streamlit.app/"
+          URL="https://nse52wkscreener-7yk4jhrqhggy9jowpphbc4.streamlit.app/"
           CJ="$(mktemp)"
           echo "Pinging $URL ..."
           # A cookie jar is REQUIRED: Streamlit Cloud bounces the first hit through
